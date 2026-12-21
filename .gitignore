@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local scans and figures
+/data/
+*.las
+*.laz
+/result_*.png
+/*_registration_result.png
